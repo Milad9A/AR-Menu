@@ -1,6 +1,6 @@
 name: ar_menu
-description: "A new Flutter project."
-publish_to: 'none'
+description: "AR Menu Visualizer - Restaurant dish visualization app with augmented reality."
+publish_to: "none"
 version: 0.1.0
 
 environment:
@@ -10,6 +10,32 @@ dependencies:
   flutter:
     sdk: flutter
 
+  # AR Functionality
+  ar_flutter_plugin: ^0.7.3
+
+  # QR Code Scanning
+  mobile_scanner: ^3.5.7
+
+  # State Management
+  provider: ^6.1.2
+
+  # Permissions
+  permission_handler: ^10.4.5
+
+  # Vector math for 3D transformations
+  vector_math: ^2.1.4
+
+dependency_overrides:
+  permission_handler: ^12.0.1
+  permission_handler_android: ^13.0.1
+  permission_handler_platform_interface: ^4.3.0
+
+  # HTTP for loading models
+  http: ^1.2.2
+
+  # Path provider for local storage
+  path_provider: ^2.1.4
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -17,3 +43,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/images/
+    - assets/icons/
